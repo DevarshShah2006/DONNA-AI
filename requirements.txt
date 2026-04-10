@@ -1,0 +1,14 @@
+openai>=1.0.0
+openai-whisper>=20231117
+speechrecognition>=3.10.0
+customtkinter>=5.2.0
+python-dotenv>=1.0.0
+chromadb>=0.4.15
+pyttsx3>=2.90
+pydub>=0.25.0
+elevenlabs>=0.2.26
+psutil>=5.9.0
+pyautogui>=0.9.54
+screen-brightness-control>=0.21.0
+numpy>=1.24.0
+Pillow>=10.0.0
